@@ -1,0 +1,1 @@
+var json__1 = {"type":"FeatureCollection","name":"_1","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","ชื่อ":"ห้องประชุมพระจันทรา วุฒิสภา อาคารรัฐสภา","ชั้น":3.0},"geometry":{"type":"Point","coordinates":[100.517006037223425,13.794997474155551]}}]}
